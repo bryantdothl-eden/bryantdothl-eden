@@ -1,23 +1,21 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1400&color=F5A524&center=true&vCenter=true&width=760&lines=marketos+%40+terminal+%3E+online;Building+MarketOS%2C+a+market+terminal+for+perp+traders;Scanners+%C2%B7+funding+views+%C2%B7+chart-based+trade+ideas;24%2F7+Telegram+delivery" alt="Intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1400&color=F5A524&center=true&vCenter=true&width=760&lines=dev+%40+terminal+%3E+online;Full-stack+developer;Trading+systems+%C2%B7+on-chain+apps+%C2%B7+bots;Shipping+every+week" alt="Intro" />
 
-<p>
-  <a href="https://marketos.live"><img src="https://img.shields.io/badge/MarketOS-marketos.live-F5A524?style=flat-square&labelColor=0d1117" alt="MarketOS" /></a>
-  <img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=flat-square&color=F5A524&label=views" alt="Profile views" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=flat-square&color=F5A524&label=views" alt="Profile views" />
 
 </div>
 
 ## `> whoami`
 
-Builder and trader. Building MarketOS.
+Full-stack developer. Most of my time goes into trading systems and on-chain apps: the data pipelines behind them, the bots that run them, and the interfaces people use to read them. I like building things that stay up 24/7 and stay fast under load.
 
-## `> ls ./building`
+## `> cat now.md`
 
-| Project | What it is | Status |
-|:--|:--|:--|
-| **MarketOS** | Market terminal for perp traders: scanners, funding views, chart-based trade ideas, 24/7 Telegram delivery | Live, private beta |
+- Real-time market data pipelines and scanners
+- Bots and alerting that run around the clock
+- Smart contracts and on-chain tooling on EVM and Solana
+- Charting and data-heavy web apps
 
 ## `> cat stack.yml`
 
