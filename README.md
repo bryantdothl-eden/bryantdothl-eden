@@ -1,44 +1,35 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39D353&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Bryant+%F0%9F%91%8B;Founder+of+Flutch%2C+multichain+token+launchpad;Building+KaryaAI;Full-stack+%C2%B7+TypeScript+%C2%B7+Solidity" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1400&color=F5A524&center=true&vCenter=true&width=760&lines=marketos+%40+terminal+%3E+online;Building+MarketOS%2C+a+market+terminal+for+perp+traders;Scanners+%C2%B7+funding+views+%C2%B7+chart-based+trade+ideas;24%2F7+Telegram+delivery" alt="Intro" />
 
 <p>
-  <a href="https://marketos.live"><img src="https://img.shields.io/badge/MarketOS-marketos.live-39D353?style=for-the-badge&labelColor=0d1117" alt="MarketOS" /></a>  <a href="https://x.com/bryantheden"><img src="https://img.shields.io/badge/X-@bryantheden-ffffff?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=for-the-badge&color=39d353&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://marketos.live"><img src="https://img.shields.io/badge/MarketOS-marketos.live-F5A524?style=flat-square&labelColor=0d1117" alt="MarketOS" /></a>
+  <img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=flat-square&color=F5A524&label=views" alt="Profile views" />
 </p>
 
 </div>
 
----
+## `> whoami`
 
-### 🛠️ Tech Stack
+Builder and trader. Building MarketOS.
 
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,solidity,py,bash&perline=15" alt="Languages" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,html,css&perline=15" alt="Frontend" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,bun,express,redis,postgres,mongodb,prisma,supabase&perline=15" alt="Backend and data" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,nginx,cloudflare,vercel,vscode&perline=15" alt="Tools and infra" /></a>
-</p>
+## `> ls ./building`
 
----
+| Project | What it is | Status |
+|:--|:--|:--|
+| **MarketOS** | Market terminal for perp traders: scanners, funding views, chart-based trade ideas, 24/7 Telegram delivery | Live, private beta |
 
-### ⏱️ Coding Time
+## `> cat stack.yml`
 
-<!--START_SECTION:waka-->
-```txt
-Coding stats appear here after the first WakaTime sync
+```yaml
+languages: [TypeScript, JavaScript, Solidity, Python, Bash]
+frontend:  [React, Next.js, Vite, Tailwind, Three.js]
+backend:   [Node.js, Bun, Express, Redis, PostgreSQL]
+chains:    [EVM, Solana]
+infra:     [Docker, Linux, Caddy, Cloudflare, Vercel, GitHub Actions]
 ```
-<!--END_SECTION:waka-->
 
----
-
-### 🏙️ Contribution City
+## `> render ./contributions --3d`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
@@ -46,9 +37,7 @@ Coding stats appear here after the first WakaTime sync
   <img alt="3D contribution city" src="./profile-3d-contrib/profile-night-rainbow.svg">
 </picture>
 
----
-
-### 🚀 Contribution Galaga
+## `> play ./contributions --galaga`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph-dark.svg">
