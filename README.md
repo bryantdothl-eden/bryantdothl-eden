@@ -7,13 +7,7 @@
 ## Tech Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,solidity,py,bash&perline=15" alt="Languages" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,redis&perline=15" alt="Backend and data" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,cloudflare,vercel&perline=15" alt="Tools and infra" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,solidity,py,bash,nodejs,redis,docker,linux,ubuntu,git,github,githubactions,cloudflare,vercel&perline=5" alt="Tech stack" /></a>
 </p>
 
 ## Contributions
