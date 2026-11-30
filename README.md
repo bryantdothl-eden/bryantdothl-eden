@@ -22,12 +22,12 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph.svg">
-  <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph.svg">
+  <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/bryantdothl/bryantdothl/output/galaga-contribution-graph.svg">
 </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=flat-square&color=F5A524&label=views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=bryantdothl&style=flat-square&color=F5A524&label=views" alt="Profile views" />
 </p>
