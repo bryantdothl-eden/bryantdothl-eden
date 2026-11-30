@@ -10,28 +10,29 @@
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,solidity,py,bash&perline=15" alt="Languages" /></a>
 </p>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,html,css&perline=15" alt="Frontend" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,redis&perline=15" alt="Backend and data" /></a>
 </p>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,bun,express,redis,postgres,mongodb,prisma,supabase&perline=15" alt="Backend and data" /></a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,nginx,cloudflare,vercel,vscode&perline=15" alt="Tools and infra" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,cloudflare,vercel&perline=15" alt="Tools and infra" /></a>
 </p>
 
 ## Contributions
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
   <img alt="3D contribution city" src="./profile-3d-contrib/profile-night-rainbow.svg">
 </picture>
+</p>
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph.svg">
   <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/bryantdothl-eden/bryantdothl-eden/output/galaga-contribution-graph.svg">
 </picture>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bryantdothl-eden&style=flat-square&color=F5A524&label=views" alt="Profile views" />
